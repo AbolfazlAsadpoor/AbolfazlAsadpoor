@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "ابوالفضل چرخ‌تاب | پورتفولیو",
+  "short_name": "Abolfazl",
+  "description": "پورتفولیوی شخصی ابوالفضل چرخ‌تاب",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d12",
+  "theme_color": "#090d12",
+  "categories": [
+    "education",
+    "personal",
+    "technology"
+  ]
+}

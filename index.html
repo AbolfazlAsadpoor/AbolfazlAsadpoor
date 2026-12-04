@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="mint">
+<head>
+  <meta charset="utf-8">
+  <script>try{if(sessionStorage.getItem("abolfazl_authenticated")==="true")document.documentElement.classList.add("has-session");}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="پورتفولیوی ابوالفضل چرخ‌تاب؛ دانشجوی کامپیوتر و علاقه‌مند به توسعه وب، طراحی رابط کاربری و الگوریتم‌ها.">
+  <meta property="og:title" content="ابوالفضل چرخ‌تاب | پورتفولیو">
+  <meta property="og:description" content="طراحی، کدنویسی و ساخت تجربه‌های دیجیتال.">
+  <title>ابوالفضل چرخ‌تاب — پورتفولیو</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <section class="login-screen" id="login-screen" aria-label="ورود به وب‌سایت">
+    <div class="login-glow login-glow-a" aria-hidden="true"></div>
+    <div class="login-glow login-glow-b" aria-hidden="true"></div>
+    <div class="login-card" id="login-card">
+      <div class="login-brand"><span class="login-brand-mark">A<span>.</span></span><span class="mono">ABOLFAZL / PRIVATE PORTFOLIO</span></div>
+      <div class="login-lock-icon" aria-hidden="true"><span></span></div>
+      <span class="login-eyebrow mono">RESTRICTED ACCESS · 01</span>
+      <h1>خوش اومدی<span>.</span></h1>
+      <p class="login-description">برای ورود به فضای شخصی ابوالفضل، رمز عبور را وارد کن.</p>
+      <form id="login-form" autocomplete="off">
+        <label for="login-password">رمز عبور</label>
+        <div class="password-field">
+          <input id="login-password" name="password" type="password" placeholder="رمز عبور را وارد کن" autocomplete="current-password" required>
+          <button type="button" id="toggle-password" class="password-toggle">نمایش</button>
+        </div>
+        <p class="login-error" id="login-error" role="alert" aria-live="polite"></p>
+        <button class="login-submit" type="submit"><span>ورود به وب‌سایت</span><span>↙</span></button>
+      </form>
+      <div class="login-foot"><span class="login-status-dot"></span> SECURE SESSION <span class="mono">© 2026</span></div>
+    </div>
+    <div class="boot-card" id="boot-sequence-view" hidden>
+      <span class="mono boot-label">ABOLFAZL.OS / INITIALIZING</span>
+      <h2>در حال آماده‌سازی<span>.</span></h2>
+      <p id="boot-log">Verifying Access...</p>
+      <div class="boot-track"><i id="boot-bar-fill"></i></div>
+    </div>
+  </section>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="reading-progress" id="reading-progress"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="ناوبری اصلی">
+      <a class="brand" href="#home" aria-label="صفحه اصلی">
+        <span class="brand-mark">A<span>.</span></span>
+        <span class="brand-name">ABOLFAZL<span class="brand-muted"> / PORTFOLIO</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="باز کردن منو" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about">درباره من</a><a href="#skills">مهارت‌ها</a><a href="#work">پروژه‌ها</a><a href="#journey">مسیر من</a>
+        <a class="nav-contact" href="#contact">ارتباط با من <span>↗</span></a>
+      </div>
+      <div class="theme-wrap">
+        <span class="theme-label">رنگ</span>
+        <button class="theme-dot mint active" data-theme-choice="mint" aria-label="تم سبزآبی"></button>
+        <button class="theme-dot violet" data-theme-choice="violet" aria-label="تم بنفش"></button>
+        <button class="theme-dot amber" data-theme-choice="amber" aria-label="تم کهربایی"></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> دانشجوی کامپیوتر · مشهد، ایران <span class="eyebrow-line"></span><span class="mono">2026 / PORTFOLIO</span></div>
+        <p class="hero-kicker">سلام، من</p>
+        <h1>ابوالفضل<br><span class="name-outline">چرخ‌تاب</span><span class="hero-period">.</span></h1>
+        <div class="hero-role"><span class="role-mark">✳</span><span id="role-text">علاقه‌مند به توسعه وب و طراحی رابط کاربری</span><span class="typing-caret"></span></div>
+        <p class="hero-intro">ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنم؛ با ترکیبی از نگاه مهندسی، طراحی دقیق و کنجکاوی برای یادگیری مداوم.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">دیدن پروژه‌ها <span>↙</span></a>
+          <a class="button button-quiet" href="#about">بیشتر درباره من <span>←</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-number">۰۴</span><span class="meta-label">تکنولوژی اصلی</span></div>
+          <i></i>
+          <div><span class="meta-number">۱۴۰۴</span><span class="meta-label">شروع مسیر دانشگاه</span></div>
+          <i></i>
+          <div><span class="meta-number">∞</span><span class="meta-label">چیزهایی برای یادگیری</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="تصویر گرافیکی با حروف اول نام">
+        <div class="art-topline"><span>FIG. 01 — PERSONAL IDENTITY</span><span class="mono">A / C</span></div>
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="art-cross cross-a"></div><div class="art-cross cross-b"></div>
+        <div class="art-core"><span class="core-small">HELLO, WORLD</span><strong>A<span>.</span></strong><span class="core-bottom">CREATIVE<br>DEVELOPER</span></div>
+        <div class="art-chip chip-top"><span class="chip-pulse"></span> OPEN TO LEARNING</div>
+        <div class="art-chip chip-bottom"><span class="mono">HTML</span><span class="chip-sep">/</span><span class="mono">CSS</span><span class="chip-sep">/</span><span class="mono">JS</span></div>
+        <div class="art-index mono">35° 41' N<br>51° 25' E</div>
+        <div class="art-side-note">DESIGN<br>MEETS<br>LOGIC</div>
+      </div>
+      <a href="#about" class="scroll-cue"><span class="scroll-line"></span> اسکرول برای کشف بیشتر</a>
+    </section>
+
+    <section class="ticker" aria-label="حوزه‌های مورد علاقه"><div class="ticker-track">
+      <span>FRONT-END DEVELOPMENT</span><b>✳</b><span>UI / UX DESIGN</span><b>✳</b><span>PYTHON</span><b>✳</b><span>ALGORITHMS</span><b>✳</b><span>C++</span><b>✳</b><span>FRONT-END DEVELOPMENT</span><b>✳</b><span>UI / UX DESIGN</span><b>✳</b><span>PYTHON</span><b>✳</b><span>ALGORITHMS</span><b>✳</b><span>C++</span><b>✳</b>
+    </div></section>
+
+    <section class="section shell" id="about">
+      <div class="section-heading reveal"><div><span class="section-index mono">01 / ABOUT</span><h2>کمی درباره <em>من</em></h2></div><p>ترکیب علاقه به تکنولوژی، طراحی و حل مسئله.</p></div>
+      <div class="about-grid">
+        <article class="about-note panel reveal">
+          <span class="panel-label">THE PERSON BEHIND THE CODE</span>
+          <h3>همیشه چیزی برای<br><span>ساختن وجود دارد.</span></h3>
+          <p>من ابوالفضل چرخ‌تاب هستم؛ دانشجوی کاردانی کامپیوتر در مؤسسه آموزش عالی حکیم طوس. از ساختن رابط‌های کاربری و تبدیل ایده‌های ساده به تجربه‌های کاربردی لذت می‌برم.</p>
+          <p>در کنار توسعه وب، به پایتون، ++C، ساختمان داده‌ها و الگوریتم‌ها علاقه دارم. اینجا گوشه‌ای از مسیر یادگیری و کارهای من است.</p>
+          <div class="signature">Abolfazl Charkhtab <span>✳</span></div>
+        </article>
+        <div class="about-side">
+          <article class="mini-panel location-panel reveal"><span class="mini-icon">⌖</span><div><span class="panel-label">BASED IN</span><h3>مشهد، ایران</h3><p>مؤسسه آموزش عالی حکیم طوس</p></div><span class="panel-number mono">01</span></article>
+          <article class="mini-panel focus-panel reveal"><span class="mini-icon">↗</span><div><span class="panel-label">CURRENT FOCUS</span><h3>Front-end & UI</h3><p>ساخت رابط‌های تمیز، واکنش‌گرا و خوش‌ساخت</p></div><span class="panel-number mono">02</span></article>
+          <article class="quote-panel reveal"><span class="quote-mark">“</span><p>هر پروژه، فرصتی برای بهتر فکر کردن و بهتر ساختن است.</p><span class="mono">A PERSONAL NOTE — 2026</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="shell">
+        <div class="section-heading reveal"><div><span class="section-index mono">02 / TOOLKIT</span><h2>ابزارهای <em>من</em></h2></div><p>مهارت‌هایی که در مسیر یادگیری و پروژه‌ها استفاده می‌کنم.</p></div>
+        <div class="skill-tabs reveal" role="group" aria-label="فیلتر مهارت‌ها">
+          <button class="filter-btn active" data-filter="all">همه</button><button class="filter-btn" data-filter="web">توسعه وب</button><button class="filter-btn" data-filter="core">برنامه‌نویسی</button>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-category="web"><div class="skill-top"><span class="skill-symbol">&lt;/&gt;</span><span class="mono skill-no">01</span></div><h3>HTML5</h3><p>ساختار معنایی، فرم‌ها و چیدمان استاندارد صفحات وب.</p><div class="skill-foot"><span>WEB STRUCTURE</span><span class="skill-level">92%</span></div><div class="skill-track"><i style="--level:92%"></i></div></article>
+          <article class="skill-card reveal" data-category="web"><div class="skill-top"><span class="skill-symbol">✳</span><span class="mono skill-no">02</span></div><h3>CSS3</h3><p>طراحی واکنش‌گرا، Flexbox، Grid و انیمیشن‌های رابط کاربری.</p><div class="skill-foot"><span>VISUAL DESIGN</span><span class="skill-level">90%</span></div><div class="skill-track"><i style="--level:90%"></i></div></article>
+          <article class="skill-card reveal" data-category="core"><div class="skill-top"><span class="skill-symbol">Py</span><span class="mono skill-no">03</span></div><h3>Python</h3><p>برنامه‌نویسی ساخت‌یافته، اتوماسیون و حل مسائل الگوریتمی.</p><div class="skill-foot"><span>PROGRAMMING</span><span class="skill-level">84%</span></div><div class="skill-track"><i style="--level:84%"></i></div></article>
+          <article class="skill-card reveal" data-category="core"><div class="skill-top"><span class="skill-symbol">C++</span><span class="mono skill-no">04</span></div><h3>C++</h3><p>مبانی زبان، اشاره‌گرها، ساختمان داده و مدیریت حافظه.</p><div class="skill-foot"><span>CORE CONCEPTS</span><span class="skill-level">80%</span></div><div class="skill-track"><i style="--level:80%"></i></div></article>
+        </div>
+        <p class="skill-disclaimer reveal">درصدها تخمینی و خودارزیابی هستند و برای نمایش تصویری سطح آشنایی درج شده‌اند.</p>
+      </div>
+    </section>
+
+    <section class="section shell" id="work">
+      <div class="section-heading reveal"><div><span class="section-index mono">03 / SELECTED WORK</span><h2>چیزهایی که <em>ساخته‌ام</em></h2></div><p>چند نمونه از تمرین‌ها و پروژه‌های مسیر من.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-feature reveal" tabindex="0" role="button" data-title="Abolfazl.OS — پورتفولیوی شخصی" data-role="طراحی رابط کاربری و توسعه فرانت‌اند" data-description="یک پورتفولیوی شخصی با طراحی واکنش‌گرا، تم‌های رنگی، بخش معرفی، مهارت‌ها، پروژه‌ها و تعاملات سبک. نسخه جدید با تمرکز بر خوانایی، ساختار منسجم و تجربه بهتر در موبایل بازطراحی شده است." data-stack="HTML5, CSS3, JavaScript, Responsive Design">
+          <div class="project-visual visual-os"><div class="visual-window"><div class="window-bar"><i></i><i></i><i></i><span>abolfazl.os</span></div><div class="window-content"><div class="mock-sidebar"></div><div class="mock-main"><b>HELLO<br>WORLD<span>.</span></b><i></i><i></i><div class="mock-blocks"><span></span><span></span><span></span></div></div></div></div><span class="visual-stamp mono">01 / WEB</span></div>
+          <div class="project-info"><div><span class="project-type">PERSONAL WEBSITE</span><h3>پورتفولیوی شخصی</h3></div><span class="project-arrow">↗</span><p>معرفی شخصی با هویت بصری مستقل و تجربه تعاملی.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        </article>
+        <article class="project-card reveal" tabindex="0" role="button" data-title="مجموعه الگوریتم‌ها و ساختمان داده" data-role="تمرین برنامه‌نویسی" data-description="مجموعه‌ای از تمرین‌های برنامه‌نویسی با تمرکز بر الگوریتم‌های پایه، جست‌وجو، مرتب‌سازی، پردازش داده و آشنایی با پیچیدگی زمانی." data-stack="Python, C++, Algorithms, Data Structures">
+          <div class="project-visual visual-code"><div class="code-sheet"><span class="mono">01&nbsp; // SORTING</span><b>function <em>sort</em>(items) {</b><i>const result = [...items];</i><i>return result.sort();</i><b>}</b><small>BUILD · TEST · IMPROVE</small></div><span class="visual-stamp mono">02 / CODE</span></div>
+          <div class="project-info"><div><span class="project-type">PROGRAMMING</span><h3>الگوریتم‌ها و ساختمان داده</h3></div><span class="project-arrow">↗</span><p>تمرین حل مسئله و پیاده‌سازی مفاهیم پایه.</p><div class="tag-list"><span>Python</span><span>C++</span><span>Algorithms</span></div></div>
+        </article>
+        <article class="project-card reveal" tabindex="0" role="button" data-title="سامانه ثبت اطلاعات دانشجو" data-role="طراحی فرم و تجربه کاربری" data-description="تمرین طراحی یک فرم ثبت اطلاعات دانشجو با فیلدهای گروه‌بندی‌شده، نمایش وضعیت تکمیل و اعتبارسنجی سمت کاربر." data-stack="HTML Forms, CSS, JavaScript, Form UX">
+          <div class="project-visual visual-form"><div class="form-mock"><span class="mono">STUDENT PORTAL / 03</span><b>فرم اطلاعات دانشجو</b><i></i><i></i><div class="form-mock-row"><i></i><i></i></div><div class="form-mock-button"></div></div><span class="visual-stamp mono">03 / UI</span></div>
+          <div class="project-info"><div><span class="project-type">ACADEMIC EXERCISE</span><h3>سامانه ثبت اطلاعات</h3></div><span class="project-arrow">↗</span><p>تمرکز بر ساختار فرم، خوانایی و بازخورد به کاربر.</p><div class="tag-list"><span>Forms</span><span>Validation</span><span>UI</span></div></div>
+        </article>
+      </div>
+      <p class="projects-note reveal">برای دیدن توضیحات هر پروژه، روی کارت آن کلیک کن.</p>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="shell">
+        <div class="section-heading reveal"><div><span class="section-index mono">04 / JOURNEY</span><h2>مسیر <em>یادگیری</em></h2></div><p>قدم‌هایی که تا اینجا برداشته‌ام.</p></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-year mono">۱۴۰۴ — اکنون</span><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-state">در حال تحصیل</span><h3>کاردانی کامپیوتر</h3><p>مؤسسه آموزش عالی حکیم طوس؛ یادگیری مبانی مهندسی نرم‌افزار، برنامه‌نویسی و توسعه وب.</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-year mono">۱۴۰۱ — ۱۴۰۴</span><div class="timeline-marker"></div><div class="timeline-content"><span class="timeline-state muted">تکمیل‌شده</span><h3>دوره متوسطه دوم</h3><p>پایان دوره متوسطه و شروع جدی‌تر مسیر یادگیری برنامه‌نویسی و فناوری.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section shell" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-copy"><span class="section-index mono">05 / SAY HELLO</span><h2>ایده‌ای داری؟<br><em>با هم صحبت کنیم.</em></h2><p>برای گفتگو درباره طراحی وب، پروژه‌های دانشجویی یا همکاری، خوشحال می‌شوم پیام بدهی.</p><a class="button button-primary" href="mailto:asadpoorab86@gmail.com">ارسال ایمیل <span>↗</span></a></div>
+        <div class="contact-side"><span class="contact-orbit"></span><span class="contact-symbol">A<span>.</span></span><div class="contact-email"><span class="panel-label">EMAIL</span><a href="mailto:asadpoorab86@gmail.com">asadpoorab86@gmail.com ↗</a></div><div class="contact-location"><span class="panel-label">LOCATION</span><span>مشهد، ایران</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell"><a class="brand" href="#top"><span class="brand-mark">A<span>.</span></span><span class="brand-name">ABOLFAZL<span class="brand-muted"> / PORTFOLIO</span></span></a><span>طراحی و توسعه با علاقه، در مسیر یادگیری.</span><span class="mono footer-year">© <span id="year"></span> ABOLFAZL</span></footer>
+
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="بستن">×</button><span class="section-index mono">PROJECT DETAILS</span><h2 id="modal-title"></h2><span class="modal-role" id="modal-role"></span><p id="modal-description"></p><div class="tag-list" id="modal-tags"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="./script.js" defer></script>
+  <script src="./auth.js" defer></script>
+</body>
+</html>
