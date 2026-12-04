@@ -1,16 +1,29 @@
-## Hi there 👋
+# Abolfazl Portfolio — نسخه بازطراحی‌شده
 
-<!--
-**AbolfazlAsadpoor/AbolfazlAsadpoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## فایل‌ها
+- `index.html` ساختار صفحه
+- `style.css` طراحی، تم‌ها و واکنش‌گرایی
+- `script.js` تعاملات رابط کاربری
+- `auth.js` صفحه ورود، بررسی رمز و قفل مجدد سایت
+- `manifest.json` تنظیمات PWA
+- `service-worker.js` کش آفلاین
 
-Here are some ideas to get you started:
+## انتشار روی GitHub Pages
+1. فایل ZIP را استخراج کن.
+2. فایل‌های داخل پوشه را در ریشه همان repository قرار بده (نه خود پوشه‌ی zip).
+3. در GitHub برو به Settings → Pages و branch اصلی و پوشه `/ (root)` را انتخاب کن.
+4. بعد از انتشار، یک بار سایت را با Ctrl+Shift+R تازه‌سازی کن.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+تمام مسیرها نسبی (`./`) هستند تا هم در دامنه اصلی و هم در آدرس‌های پروژه‌ای GitHub Pages درست کار کنند.
+
+## قابل شخصی‌سازی
+- ایمیل در `index.html` را در صورت نیاز تغییر بده.
+- درصد مهارت‌ها و متن پروژه‌ها را مطابق واقعیت خودت به‌روزرسانی کن.
+- کارت‌های پروژه فعلاً پیش‌نمایش گرافیکی CSS دارند و به فایل تصویر خارجی نیاز ندارند.
+
+
+## رمز عبور سایت
+- رمز فعلی: `1234` (همان رمز نسخه قبلی).
+- برای تغییر رمز، مقدار `WEBSITE_PASSWORD` را در فایل `auth.js` تغییر بده.
+- بعد از ورود، دسترسی تا زمان بسته‌شدن همان تب مرورگر فعال می‌ماند؛ دکمه قفل در نوار بالا هم سایت را دوباره قفل می‌کند.
+- **نکته مهم:** چون سایت روی GitHub Pages و به‌صورت استاتیک میزبانی می‌شود، این قفل فقط یک محدودکننده نمایشی سمت مرورگر است؛ رمز داخل فایل JavaScript قابل مشاهده است و برای اطلاعات محرمانه یا امنیت واقعی مناسب نیست.
